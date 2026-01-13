@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+  <!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
+
+
+  <url>
+    <loc>https://www.con-nect.social/</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/lms</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/lms-pricing</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/login</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/lms/client</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/checkout/basic-plan</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/checkout/standard-plan</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.64</priority>
+  </url>
+  <url>
+    <loc>https://www.con-nect.social/checkout/premium-plan</loc>
+    <lastmod>2024-09-23T15:08:02+00:00</lastmod>
+    <priority>0.64</priority>
+  </url>
+
+
+</urlset>
